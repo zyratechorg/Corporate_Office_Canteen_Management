@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -91,7 +91,7 @@
     <div class="dashboard-overlay" id="dashboardOverlay"></div>
 
     <aside class="md-dashboard-sidebar">
-        <a href="../index.html" class="md-sidebar-brand text-decoration-none"><i class="bi bi-box-seam me-2 text-accent"></i> MealDesk</a>
+        <a href="../index.html" class="md-sidebar-brand text-decoration-none"><img src="../assets/img/logo.svg" alt="MealDesk" height="40"></a>
         <div class="py-3 flex-grow-1">
             <span class="text-uppercase text-muted small fw-bold px-4 mb-2 d-block opacity-75">Overview</span>
             <a href="index.html" class="md-sidebar-link"><i class="bi bi-grid"></i> Dashboard</a>
@@ -130,18 +130,18 @@
                         <div class="d-flex justify-content-between align-items-start mb-4 position-relative z-index-1">
                             <div>
                                 <p class="mb-1 text-white-50 text-uppercase fw-bold small">Current Balance</p>
-                                <h1 class="display-4 fw-bold mb-0">₹1,250.00</h1>
+                                <h1 class="display-4 fw-bold mb-0">?1,250.00</h1>
                             </div>
                             <i class="bi bi-wallet2 display-6 opacity-50"></i>
                         </div>
                         <div class="d-flex gap-4 position-relative z-index-1">
                             <div>
                                 <p class="mb-0 text-white-50 small">Monthly Spent</p>
-                                <h6 class="mb-0 fw-bold">₹3,450.00</h6>
+                                <h6 class="mb-0 fw-bold">?3,450.00</h6>
                             </div>
                             <div>
                                 <p class="mb-0 text-white-50 small">Subsidy Added</p>
-                                <h6 class="mb-0 fw-bold">₹2,000.00</h6>
+                                <h6 class="mb-0 fw-bold">?2,000.00</h6>
                             </div>
                         </div>
                     </div>
@@ -153,15 +153,15 @@
                             
                             <label class="form-label small fw-bold text-muted">Quick Add Amounts</label>
                             <div class="row g-2 mb-4">
-                                <div class="col-3"><div class="quick-add-btn">₹100</div></div>
-                                <div class="col-3"><div class="quick-add-btn">₹250</div></div>
-                                <div class="col-3"><div class="quick-add-btn active">₹500</div></div>
-                                <div class="col-3"><div class="quick-add-btn">₹1000</div></div>
+                                <div class="col-3"><div class="quick-add-btn">?100</div></div>
+                                <div class="col-3"><div class="quick-add-btn">?250</div></div>
+                                <div class="col-3"><div class="quick-add-btn active">?500</div></div>
+                                <div class="col-3"><div class="quick-add-btn">?1000</div></div>
                             </div>
                             
                             <label class="form-label small fw-bold text-muted">Or enter custom amount</label>
                             <div class="input-group mb-4">
-                                <span class="input-group-text bg-transparent border-end-0 fw-bold">₹</span>
+                                <span class="input-group-text bg-transparent border-end-0 fw-bold">?</span>
                                 <input type="number" class="form-control border-start-0 ps-0 shadow-none" value="500">
                             </div>
                             
@@ -187,7 +187,7 @@
                                 <i class="bi bi-plus-lg me-2"></i> Add New Payment Method
                             </div>
                             
-                            <button class="btn btn-primary w-100 rounded-pill py-2 mt-2 fw-bold" onclick="alert('Redirecting to payment gateway...')">Proceed to Pay ₹500</button>
+                            <button class="btn btn-primary w-100 rounded-pill py-2 mt-2 fw-bold" onclick="alert('Redirecting to payment gateway...')">Proceed to Pay ?500</button>
                         </div>
                     </div>
                 </div>
@@ -209,7 +209,7 @@
                                             <small class="text-muted">Today, 10:15 AM</small>
                                         </div>
                                     </div>
-                                    <span class="fw-bold text-danger">-₹231</span>
+                                    <span class="fw-bold text-danger">-?231</span>
                                 </li>
                                 <li class="transaction-row">
                                     <div class="d-flex align-items-center gap-3">
@@ -219,7 +219,7 @@
                                             <small class="text-muted">Yesterday, 14:00 PM</small>
                                         </div>
                                     </div>
-                                    <span class="fw-bold text-success">+₹1,000</span>
+                                    <span class="fw-bold text-success">+?1,000</span>
                                 </li>
                                 <li class="transaction-row">
                                     <div class="d-flex align-items-center gap-3">
@@ -229,7 +229,7 @@
                                             <small class="text-muted">12 Aug, 08:30 AM</small>
                                         </div>
                                     </div>
-                                    <span class="fw-bold text-danger">-₹150</span>
+                                    <span class="fw-bold text-danger">-?150</span>
                                 </li>
                                 <li class="transaction-row">
                                     <div class="d-flex align-items-center gap-3">
@@ -239,7 +239,7 @@
                                             <small class="text-muted">01 Aug, 00:00 AM</small>
                                         </div>
                                     </div>
-                                    <span class="fw-bold text-success">+₹2,000</span>
+                                    <span class="fw-bold text-success">+?2,000</span>
                                 </li>
                                 <li class="transaction-row">
                                     <div class="d-flex align-items-center gap-3">
@@ -249,7 +249,7 @@
                                             <small class="text-muted">30 Jul, 15:45 PM</small>
                                         </div>
                                     </div>
-                                    <span class="fw-bold text-danger">-₹85</span>
+                                    <span class="fw-bold text-danger">-?85</span>
                                 </li>
                             </ul>
                         </div>
@@ -268,18 +268,18 @@
             btn.addEventListener('click', function() {
                 document.querySelectorAll('.quick-add-btn').forEach(b => b.classList.remove('active'));
                 this.classList.add('active');
-                // Update input value (removing the ₹ sign)
-                const amount = this.innerText.replace('₹', '');
+                // Update input value (removing the ? sign)
+                const amount = this.innerText.replace('?', '');
                 document.querySelector('input[type="number"]').value = amount;
                 // Update button text
-                document.querySelector('.btn-primary').innerText = `Proceed to Pay ₹${amount}`;
+                document.querySelector('.btn-primary').innerText = `Proceed to Pay ?${amount}`;
             });
         });
         
         // Update button when input changes manually
         document.querySelector('input[type="number"]').addEventListener('input', function() {
             document.querySelectorAll('.quick-add-btn').forEach(b => b.classList.remove('active'));
-            document.querySelector('.btn-primary').innerText = `Proceed to Pay ₹${this.value || 0}`;
+            document.querySelector('.btn-primary').innerText = `Proceed to Pay ?${this.value || 0}`;
         });
     </script>
 </body>
